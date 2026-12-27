@@ -1,6 +1,6 @@
 # [Alan Naqshbandi](https://www.linkedin.com/in/alan-naqshbandi-57788588) | Azure Cloud Security Engineer
 
-<h2>SOC Analyst with hands-on experience in security monitoring, alert investigation, Threat hunting and incident analysis using Microsoft Sentinel, KQL, and Microsoft Defender. Currently expanding knowledge of Azure cloud security through practical challenge labs, hands-on projects, and independent learning. Focused on developing skills in cloud security engineering, Azure infrastructure protection, and security best practices, with the goal of transitioning into an Azure Security Engineer role.
+<h2>SOC Analyst with hands-on experience in security monitoring, alert investigation, threat hunting and incident analysis using Microsoft Sentinel, KQL, and Microsoft Defender. Currently expanding knowledge of Azure cloud security through practical challenge labs, hands-on projects, and independent learning. Focused on developing skills in cloud security engineering, Azure infrastructure protection, and security best practices, with the goal of transitioning into an Azure Security Engineer role.
 
 
 <h3>Tools: Azure CLI · PowerShell · Bicep · KQL · Microsoft Sentinel · Entra ID · Defender for Cloud · VS Code · GitHub<h3>
