@@ -1,6 +1,6 @@
 # [Alan Naqshbandi](https://www.linkedin.com/in/alan-naqshbandi-57788588) | Azure Cloud Security Engineer
 
-<h2>Azure Security Engineer with SOC/SIEM background transitioning from threat detection to cloud security engineering. Specialized in identity security, network hardening, and security incident response on Azure. Hands-on experience troubleshooting and remediating real security misconfigurations across RBAC, Private Endpoints, Key Vault, and Conditional Access.
+<h2>SOC Analyst with hands-on experience in security monitoring, alert investigation, and incident analysis using Microsoft Sentinel, KQL, and Microsoft Defender. Currently expanding expertise in Azure cloud security through practical labs, hands-on projects, and independent learning. Focused on building skills in cloud security engineering, Azure infrastructure protection, and security best practices, with a career goal of transitioning into an Azure Security Engineer role.
 
 
 <h3>Tools: Azure CLI · PowerShell · Bicep · KQL · Microsoft Sentinel · Entra ID · Defender for Cloud · VS Code · GitHub<h3>
