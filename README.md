@@ -35,11 +35,11 @@
 
  <h3> AI Projects
    - AI SOC Analyst Agent (Python · Claude API):
-      The Analyst That Needs Permission.
+      <b>The Analyst That Needs Permission.<b/>
    - AI Azure Posture Reviewer (Python · Claude API · Bicep):
-     The Auditor That Cannot Change Anything.
+      <b>The Auditor That Cannot Change Anything.<b/>
   - Multi-Agent Security Brief (Python · Claude API):
-     Two Experts, One Executive Brief.
+     <b> Two Experts, One Executive Brief.<b/>
 <!-- <h3>📚 Certifications In Progress<h3>
 
 <h3>🔄 AZ-104 — Microsoft Azure Administrator<h3>
