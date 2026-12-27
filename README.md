@@ -33,7 +33,13 @@
 - <b>BlueBank (Portal-Configured):</b>
   - [Financial institution migration to Azure with security controls](https://github.com/AlanNaqshbandi/BlueBank)
 
-
+ <h3> AI Projects
+   - AI SOC Analyst Agent (Python · Claude API):
+      The Analyst That Needs Permission.
+   - AI Azure Posture Reviewer (Python · Claude API · Bicep):
+     The Auditor That Cannot Change Anything.
+  - Multi-Agent Security Brief (Python · Claude API):
+     Two Experts, One Executive Brief.
 <!-- <h3>📚 Certifications In Progress<h3>
 
 <h3>🔄 AZ-104 — Microsoft Azure Administrator<h3>
