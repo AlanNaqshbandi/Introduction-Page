@@ -33,6 +33,7 @@
 - <b>BlueBank (Portal-Configured):</b>
   - [Financial institution migration to Azure with security controls](https://github.com/AlanNaqshbandi/BlueBank)
 
+
 <!-- <h3>📚 Certifications In Progress<h3>
 
 <h3>🔄 AZ-104 — Microsoft Azure Administrator<h3>
