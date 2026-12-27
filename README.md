@@ -12,7 +12,7 @@
 - Monitoring & Detection (Azure Monitor, Log Analytics, Sentinel concepts).
 - Secure Cloud Architecture & Design.
 
-## ⭐Enterprise Azure Cloud Infrastructure labs & Projects (AZ-104 & AZ-500)
+## ⭐Enterprise Azure Cloud Infrastructure labs & Projects
 
 - <b>Challenge Lab — NSG Troubleshooting through VSCode (Tools Used:PowerShell · Azure CLI · Bicep):</b>
   - [The VM That Cannot Talk](https://github.com/AlanNaqshbandi/The-VM-That-Cannot-Talk)
@@ -33,11 +33,11 @@
 - <b>BlueBank (Portal-Configured):</b>
   - [Financial institution migration to Azure with security controls](https://github.com/AlanNaqshbandi/BlueBank)
 
-<h3>📚 Certifications In Progress<h3>
+//<h3>📚 Certifications In Progress<h3>
 
-<h3>🔄 AZ-104 — Microsoft Azure Administrator<h3>
-<h3>🔄 AZ-500 — Microsoft Azure Security Engineer<h3>
-<h3>🔄 SC-300 — Microsoft Identity and Access Administrator<h3>
+//<h3>🔄 AZ-104 — Microsoft Azure Administrator<h3>
+//<h3>🔄 AZ-500 — Microsoft Azure Security Engineer<h3>
+//<h3>🔄 SC-300 — Microsoft Identity and Access Administrator<h3>
 
 
 
